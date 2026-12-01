@@ -409,6 +409,23 @@ LEMON CHERRY GÉLATO🍋🍒`,
                     image: '',
                     badgeText: '1 produit',
                     products: [
+                        {
+                            id: 'BLACK CHERRY PUNCH🍒',
+                            name: 'BLACK CHERRY PUNCH🍒',
+                            farm: 'HASH DREAM 🔬🧪',
+                            promoEligible: false,
+                            type: 'PLASMASTATIC',
+                            image: 'ProductBCP.jpg',
+                            video: 'VideoBCP.mp4',
+                            description: '💎 <b>BLACK CHERRY PUNCH</b> 🍒\n\n PLATE 50G \n Extraction haute tension. Profil fruité et gassy.',
+                            tarifs: [
+                                { weight: '5g', price: 90.00 },
+                                { weight: '10g', price: 160.00 },
+                                { weight: '25g', price: 300.00 },
+                                { weight: '50g', price: 500.00 },
+                                { weight: '100g', price: 900.00 }
+                            ]
+                        },
                        /*  {
                             id: 'MANDARINA🍊',
                             name: 'MANDARINA🍊',
