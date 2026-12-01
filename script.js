@@ -412,7 +412,7 @@ LEMON CHERRY GÉLATO🍋🍒`,
                         {
                             id: 'BLACK CHERRY PUNCH🍒',
                             name: 'BLACK CHERRY PUNCH🍒',
-                            farm: 'HASH DREAM 🔬🧪',
+                            farm: 'HASH DREAM MOUTAINS🧑‍🌾',
                             promoEligible: false,
                             type: 'PLASMASTATIC',
                             image: 'ProductBCP.jpg',
@@ -443,7 +443,7 @@ LEMON CHERRY GÉLATO🍋🍒`,
                                 { weight: '100g', price: 750.00 }
                             ]
                         }, */
-                        {
+                       /*  {
                             id: 'BLACK CHERRY PUNCH🍒🥊',
                             name: 'BLACK CHERRY PUNCH🍒🥊',
                             farm: 'HASH DREAM MOUTAINS🧑‍🌾',
@@ -459,7 +459,7 @@ LEMON CHERRY GÉLATO🍋🍒`,
                                 { weight: '50g', price: 500.00 },
                                 { weight: '100g', price: 950.00 }
                             ]
-                        },
+                        }, */
                     ]
                 },
                 {
