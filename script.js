@@ -287,6 +287,23 @@ LEMON CHERRY GÉLATO🍋🍒`,
                     badgeText: '1 produit',
                     products: [
                         {
+                            id: 'MILK LIME🍋',
+                            name: 'MILK LIME🍋',
+                            farm: 'JÉRÔME GENETIC 👨‍🌾',
+                            promoEligible: false,
+                            type: 'FRESH FROZEN',
+                            image: 'ProductML.jpg',
+                            video: 'VideoML.mp4',
+                            description: '',
+                            tarifs: [
+                                { weight: '5g', price: 70.00 },
+                                { weight: '10g', price: 120.00 },
+                                { weight: '25g', price: 220.00 },
+                                { weight: '50g', price: 380.00 },
+                                { weight: '100g', price: 750.00 }
+                            ]
+                        },
+                        {
                             id: 'PEACH TSUNAMI 🍑🌊',
                             name: 'PEACH TSUNAMI 🍑🌊',
                             farm: '⛽ GAZ SÉLECTION',
@@ -468,7 +485,7 @@ LEMON CHERRY GÉLATO🍋🍒`,
                     image: '',
                     badgeText: '1 produit',
                     products: [
-                        {
+                        /* {
                             id: 'GELATO RUNTZ🍋‍🟩',
                             name: 'GELATO RUNTZ🍋‍🟩',
                             farm: 'STATIC NO FARMZ 🍃',
@@ -483,7 +500,7 @@ LEMON CHERRY GÉLATO🍋🍒`,
                                 { weight: '25g', price: 200.00 },
                                 { weight: '50g', price: 380.00 },
                             ]
-                        },
+                        }, */
                         /* {
                             id: 'pinacolada 🍹',
                             name: 'Pinacolada 🍹',
